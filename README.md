@@ -2,7 +2,7 @@
 
 Turns the raw file of a survey into clean, scored data, without writing code.
 
-The website opens soon. The link will be here.
+**Open the app:** https://surveycleaner.web.app
 
 ![The first page](pictures/first-page.png)
 
