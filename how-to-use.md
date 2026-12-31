@@ -27,7 +27,7 @@ When you are done, press **Get my clean data**.
 
 ## Step 3. Download
 
-Choose Excel, Google Sheets, SPSS, R or another program, and press the **Download** button. You sign in with Google the first time.
+Choose Excel, Google Sheets, SPSS or R. For another program, press **Other** and pick it from the list: jamovi, JASP, PSPP, Python, Stata, SAS or any other program. Then press the **Download** button. You sign in with Google the first time.
 
 This page also has:
 
