@@ -4,7 +4,11 @@ Turns the raw file of a survey into clean, scored data, without writing code.
 
 **Open the app:** https://surveycleaner.web.app
 
-![The first page](pictures/first-page.png)
+![A short look at the app](pictures/demo.gif)
+
+[Watch the full video](survey-cleaner-demo.mp4) · [How to use it](how-to-use.md) · [One-page summary (PDF)](survey-cleaner-summary.pdf)
+
+The survey in the video is made up.
 
 ## The problem
 
