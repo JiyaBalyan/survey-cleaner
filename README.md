@@ -1,6 +1,6 @@
 # Survey Cleaner
 
-Turns the raw file of a survey into clean, scored data, without writing code.
+Turns the raw file of a survey into clean, scored data.
 
 **Open the app:** https://surveycleaner.web.app
 
