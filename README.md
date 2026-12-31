@@ -2,7 +2,11 @@
 
 Turns the raw file of a survey into clean, scored data.
 
-**Open the app:** https://surveycleaner.web.app
+| | |
+|---|---|
+| **Website** | [surveycleaner.web.app](https://surveycleaner.web.app) |
+| **Android app** | [Download Survey-Cleaner.apk](https://github.com/JiyaBalyan/survey-cleaner/raw/main/Survey-Cleaner.apk) · [how to install it](#android-app) |
+| **Computer** | Open the website in Chrome or Edge and press the install button in the address bar |
 
 ![A short look at the app](pictures/demo.gif)
 
@@ -25,6 +29,16 @@ Survey tools such as Google Forms collect answers. They do not check whether the
 It finds repeated and test responses, turns opposite questions around, works out scores and their reliability (Cronbach's alpha), and compares groups with a suitable test. It always shows who was left out and why.
 
 ![The result](pictures/download.png)
+
+## Android app
+
+Needs Android 10 or newer, Chrome and the internet.
+
+1. On the phone, open this page and press [Download](https://github.com/JiyaBalyan/survey-cleaner/raw/main/Survey-Cleaner.apk).
+2. Open the downloaded file.
+3. If the phone asks, allow installing from this source, then press **Install**. Android asks this for every app that does not come from the Play Store.
+
+The app opens the same website, so it always has the newest version.
 
 ## Decisions behind it
 
