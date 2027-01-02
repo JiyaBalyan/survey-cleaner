@@ -1,6 +1,6 @@
 # Survey Cleaner
 
-**Clean your survey effortlessly, even with 10,000s of responses.** Less time, less effort, and data that is ready to use.
+Turns the raw file of a survey into clean, scored data.
 
 | | |
 |---|---|
@@ -16,8 +16,6 @@ The survey in the video is made up.
 
 ## The problem
 
-Everyone plans for the survey. Nobody plans for what comes after it. The responses arrive and the sheet is a mess: the same person twice, test entries, and "Delhi", "delhi" and "Dellhi" counted as three places. So you correct it by hand, row after row, and by the third evening you are no longer sure what you have already fixed. With 50 responses that is tiring. With 10,000 it is not realistic.
-
 Survey tools such as Google Forms collect answers. They do not check whether the answers can be trusted. People answer twice, fail attention checks or pick the same answer all the way down, and some questions are worded the opposite way. Cleaning this by hand takes hours, and it is easy to do it differently each time or to forget what was removed.
 
 ## What it does
@@ -30,11 +28,11 @@ Survey tools such as Google Forms collect answers. They do not check whether the
 
 It finds repeated and test responses, turns opposite questions around, works out scores and their reliability (Cronbach's alpha), and compares groups with a suitable test. It always shows who was left out and why.
 
+**You have the last word.** Open any row to read everything that person answered, then keep it or leave it out, before or after cleaning.
+
+![Every answer of one person](pictures/answers.png)
+
 ![The result](pictures/download.png)
-
-## Tested
-
-By people, on real surveys, with tens of thousands of responses.
 
 ## Android app
 
